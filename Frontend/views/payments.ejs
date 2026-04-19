@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment history</title>
+</head>
+<body>
+    <h2>Payment History</h2>
+
+<ul>
+    <% payments.forEach(p=> { %>
+        <li>
+            Order: <%= p.order_id %> |
+                Payment: <%= p.payment_id %> |
+                    Status: <%= p.status %>
+        </li>
+        <% }) %>
+</ul>
+</body>
+</html>
